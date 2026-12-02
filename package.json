@@ -1,0 +1,29 @@
+{
+  "name": "atlas-elsewhere",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "predev": "node scripts/package-project.js",
+    "dev": "node --env-file-if-exists=.env server/index.js",
+    "prebuild": "node scripts/package-project.js",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.js --production",
+    "package:source": "node scripts/package-project.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "fflate": "^0.8.2",
+    "vite": "^6.0.5"
+  }
+}
